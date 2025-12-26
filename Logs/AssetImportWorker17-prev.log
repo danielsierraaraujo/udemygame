@@ -1,0 +1,458 @@
+Using pre-set license
+Built from '6000.0/respin/6000.0.60f1-f02d6f9f9009' branch; Version is '6000.0.60f1 (61dfb374e36f) revision 6414259'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) 64bit Professional' Language: 'es' Physical Memory: 32383 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2025-12-25T21:05:45Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.0.60f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker17
+-projectPath
+C:/Users/danie/OneDrive/Desktop/UdemyProyect
+-logFile
+Logs/AssetImportWorker17.log
+-srvPort
+53294
+-job-worker-count
+15
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/danie/OneDrive/Desktop/UdemyProyect
+C:/Users/danie/OneDrive/Desktop/UdemyProyect
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [32964]  Target information:
+
+Player connection [32964]  * "[IP] 192.168.100.55 [Port] 0 [Flags] 2 [Guid] 816773261 [EditorId] 816773261 [Version] 1048832 [Id] WindowsEditor(7,Daniel) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [32964]  * "[IP] 172.26.128.1 [Port] 0 [Flags] 2 [Guid] 816773261 [EditorId] 816773261 [Version] 1048832 [Id] WindowsEditor(7,Daniel) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [32964]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 816773261 [EditorId] 816773261 [Version] 1048832 [Id] WindowsEditor(7,Daniel) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [32964] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [32964] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 15
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 1.50 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.60f1 (61dfb374e36f)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.60f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/danie/OneDrive/Desktop/UdemyProyect/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4080 Laptop GPU (ID=0x27e0)
+    Vendor:   NVIDIA
+    VRAM:     11997 MB
+    Driver:   32.0.15.8180
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.60f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.60f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.60f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56616
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.60f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.60f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002754 seconds.
+- Loaded All Assemblies, in  0.308 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.278 seconds
+Domain Reload Profiling: 585ms
+	BeginReloadAssembly (117ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (25ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (118ms)
+		LoadAssemblies (115ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (116ms)
+			TypeCache.Refresh (115ms)
+				TypeCache.ScanAssembly (105ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (278ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (242ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (18ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (57ms)
+			ProcessInitializeOnLoadAttributes (127ms)
+			ProcessInitializeOnLoadMethodAttributes (36ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.672 seconds
+Refreshing native plugins compatible for Editor in 1.51 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.784 seconds
+Domain Reload Profiling: 1454ms
+	BeginReloadAssembly (127ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (25ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (27ms)
+	LoadAllAssembliesAndSetupDomain (482ms)
+		LoadAssemblies (318ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (232ms)
+			TypeCache.Refresh (168ms)
+				TypeCache.ScanAssembly (151ms)
+			BuildScriptInfoCaches (54ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (785ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (655ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (125ms)
+			ProcessInitializeOnLoadAttributes (433ms)
+			ProcessInitializeOnLoadMethodAttributes (86ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 1.28 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6715 unused Assets / (5.4 MB). Loaded Objects now: 7384.
+Memory consumption went from 155.3 MB to 149.9 MB.
+Total: 10.298000 ms (FindLiveObjects: 0.628400 ms CreateObjectMapping: 0.493300 ms MarkObjects: 6.651400 ms  DeleteObjects: 2.523500 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 5767.225137 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/collectibles_raspberry_small_7.png
+  artifactKey: Guid(b6bba6c2f2f1eab4f91e08cafac8cf62) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/collectibles_raspberry_small_7.png using Guid(b6bba6c2f2f1eab4f91e08cafac8cf62) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3c34cd37dfea2a295ecb92de81246051') in 0.1754593 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/UniversalRenderPipelineGlobalSettings.asset
+  artifactKey: Guid(93b439a37f63240aca3dd4e01d978a9f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/UniversalRenderPipelineGlobalSettings.asset using Guid(93b439a37f63240aca3dd4e01d978a9f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'be9a2ac1c753cdbff2b20c639a02fad6') in 0.0757734 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/character_berie_idle_4.png
+  artifactKey: Guid(3114705b1f659b649930df3945888fd5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/character_berie_idle_4.png using Guid(3114705b1f659b649930df3945888fd5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '902a2090d2272547f865b3a4faef3ca4') in 0.0249767 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/collectibles_raspberry_big_1.png
+  artifactKey: Guid(fb2b4d0b8a2a0c041a95dc9ea5185e77) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/collectibles_raspberry_big_1.png using Guid(fb2b4d0b8a2a0c041a95dc9ea5185e77) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '115ac55451a594da4ffd66c4eecaea27') in 0.0201749 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/object_barrel_heavy_explode_6.png
+  artifactKey: Guid(eded9e8deec724248bb351e2a95790e8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/object_barrel_heavy_explode_6.png using Guid(eded9e8deec724248bb351e2a95790e8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'daebe1d0f7bf4472543310cf628e027d') in 0.0214603 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/object_barrel_life_explode5.png
+  artifactKey: Guid(fdb8e346bd8874f4dad978a1101db701) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/object_barrel_life_explode5.png using Guid(fdb8e346bd8874f4dad978a1101db701) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '49f87f48e61267dcad3732e56cdb6143') in 0.023271 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/object_barrel_life_idle.png
+  artifactKey: Guid(fe38944126d67dd41a2ab973727f5a34) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/object_barrel_life_idle.png using Guid(fe38944126d67dd41a2ab973727f5a34) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3059af360eada32fa0e5a644ac3f9ce9') in 0.0246535 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/object_barrel_light_explode_3.png
+  artifactKey: Guid(df82104d0b055f144b79c2dc4f1c0349) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/object_barrel_light_explode_3.png using Guid(df82104d0b055f144b79c2dc4f1c0349) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a7bf89d389bd542f4c3e9d36380f490a') in 0.030969 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/collectibles_coin_bronze1_2.png
+  artifactKey: Guid(23406c2b5c1fed244b564ba3dab30093) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/collectibles_coin_bronze1_2.png using Guid(23406c2b5c1fed244b564ba3dab30093) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '984682ea0d3839703d079fd26a465a1c') in 0.0237876 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/collectibles_life2_7.png
+  artifactKey: Guid(85bc7e9f82ff9f44291eb4ed7a57a633) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/collectibles_life2_7.png using Guid(85bc7e9f82ff9f44291eb4ed7a57a633) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9aac9a06384649d808a0b441d58fd75b') in 0.0241903 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/collectibles_coin_royal_1.png
+  artifactKey: Guid(503ce17873fe8d04290bc2dc1fe0954e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/collectibles_coin_royal_1.png using Guid(503ce17873fe8d04290bc2dc1fe0954e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7030c724baf3fe1c87f802e50dfccc1e') in 0.0205973 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/collectibles_coin_gold_3.png
+  artifactKey: Guid(feaf57ea1acf9194abeabc83b18154e7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/collectibles_coin_gold_3.png using Guid(feaf57ea1acf9194abeabc83b18154e7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '59b158db6e4635fc93c54156087875d5') in 0.0248808 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/object_barrel_heavy_idle.png
+  artifactKey: Guid(9f758b42558cca241a49d97c1c3a5692) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/object_barrel_heavy_idle.png using Guid(9f758b42558cca241a49d97c1c3a5692) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ecb31e4ef880ac657329fcd26d51083c') in 0.0237073 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/character_berie_idle_poisoned_4.png
+  artifactKey: Guid(1f2635eb87b5a8044a8427a3a2f5084d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/character_berie_idle_poisoned_4.png using Guid(1f2635eb87b5a8044a8427a3a2f5084d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b58f3689171f3e0a2a4969597786a3a5') in 0.0250763 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/collectibles_coin_bronze1.png
+  artifactKey: Guid(6b08ce27425c2694f8ad892a8b750aea) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/collectibles_coin_bronze1.png using Guid(6b08ce27425c2694f8ad892a8b750aea) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '963d0f065ce246db7907c5fc5ebed5c0') in 0.0267473 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/character_berie_attack2.png
+  artifactKey: Guid(a1d9aac592248cb4f9fe43fa89121dbe) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/character_berie_attack2.png using Guid(a1d9aac592248cb4f9fe43fa89121dbe) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '44c24978fd37c2ef6c82f10078c86a4b') in 0.0273063 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/collectibles_raspberry_small.png
+  artifactKey: Guid(a901d526dc9d3c7489dd04ab1018b8cb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/collectibles_raspberry_small.png using Guid(a901d526dc9d3c7489dd04ab1018b8cb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '249881661c5d82ac7d6fc0f84e71b18d') in 0.0263701 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/vegetatation_grass_small2.png
+  artifactKey: Guid(36956f05caf3a2d43b2a5402bfdb26da) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/vegetatation_grass_small2.png using Guid(36956f05caf3a2d43b2a5402bfdb26da) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '42b4195a9a15cc2af816f04a1bae4c0c') in 0.0237977 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/vegetatation_grass_small_row3_2.png
+  artifactKey: Guid(e5e645b0fbf48714ca35d588248ca7ff) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/vegetatation_grass_small_row3_2.png using Guid(e5e645b0fbf48714ca35d588248ca7ff) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ff8d289df25b1f0d2f0b9296fb4f186f') in 0.023109 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/tilemap_0.asset
+  artifactKey: Guid(d59e20f3a0bcfda4ea19798d2a2ba797) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/tilemap_0.asset using Guid(d59e20f3a0bcfda4ea19798d2a2ba797) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2dc6397d44f460656bb5791ea30c9a49') in 0.0242896 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/collectibles_coin_silver.png
+  artifactKey: Guid(1bfa1832b93db2943855b1527bf49ad9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/collectibles_coin_silver.png using Guid(1bfa1832b93db2943855b1527bf49ad9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2b915fba7c9e7e5243d6d4f2fff76db7') in 0.0237658 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/vfx_effect_consume_2.png
+  artifactKey: Guid(3fc1bfce81530b64d89ae955706a0c62) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/vfx_effect_consume_2.png using Guid(3fc1bfce81530b64d89ae955706a0c62) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd37e649963a79899d7fc401024002528') in 0.027181 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/object_barrel_heavy.png
+  artifactKey: Guid(c95b0841ed61b6d43b9aabd0f90d3106) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/object_barrel_heavy.png using Guid(c95b0841ed61b6d43b9aabd0f90d3106) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7b88d6d5bb9e26ce3731583b2d61742f') in 0.038532 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/vegetatation_grass_small_row3_1.png
+  artifactKey: Guid(e7a27015eba3ceb4aa7b59f920451313) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/vegetatation_grass_small_row3_1.png using Guid(e7a27015eba3ceb4aa7b59f920451313) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f33d856bb111db44a821f0f3febc67c0') in 0.0209936 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/tilemap_25.asset
+  artifactKey: Guid(08d8a7d8e29bf2e409b66f5cb176bdcf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/tilemap_25.asset using Guid(08d8a7d8e29bf2e409b66f5cb176bdcf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cb47cce49e3ac3d4bbcc2b7e16413e0b') in 0.016798 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/tilemap_2.asset
+  artifactKey: Guid(fc57575d069a1974b9d5c37b8ec6e69f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/tilemap_2.asset using Guid(fc57575d069a1974b9d5c37b8ec6e69f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '089cc5d7a51fff4b81deeba1d27fa3bd') in 0.0180522 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/trap_spike.png
+  artifactKey: Guid(2c146d6391ae68d4881ea3f318ec35a6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/trap_spike.png using Guid(2c146d6391ae68d4881ea3f318ec35a6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd2a247df11257ba60ff24d585ae4453e') in 0.0340456 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 18
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/tilemap_46.asset
+  artifactKey: Guid(3d2b1a631201a7942a62ce574cd67a62) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/tilemap_46.asset using Guid(3d2b1a631201a7942a62ce574cd67a62) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cdced82612b54db38e5ef9e16a1d99d6') in 0.0183395 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/tilemap_31.asset
+  artifactKey: Guid(6907a1f7741eb1e40b2e2fca30681b78) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/tilemap_31.asset using Guid(6907a1f7741eb1e40b2e2fca30681b78) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a54b3ea64a331cf4e7fb412e7a2352cc') in 0.0170502 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/tilemap_43.asset
+  artifactKey: Guid(7445cdd10437d2f46ac431a0bab38109) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/tilemap_43.asset using Guid(7445cdd10437d2f46ac431a0bab38109) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c10d7101ae105e0d73e8a0566d1b6762') in 0.0165258 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/vfx_effect_consume.png
+  artifactKey: Guid(dbaf662e2d3e0424c91d7a7f7df28f0f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/Spritesheet/vfx_effect_consume.png using Guid(dbaf662e2d3e0424c91d7a7f7df28f0f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ca2430e263a32c380398641334663cb7') in 0.0254385 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/object_barrel_light_explode_5.png
+  artifactKey: Guid(94b079a2b14d021458a5f0dda42a5c48) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/Berie's_Adventure_Seaside_Asset_Pack_Free/Berie's_Adventure_Seaside_Asset_Pack_Free/PNG/object_barrel_light_explode_5.png using Guid(94b079a2b14d021458a5f0dda42a5c48) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ddb994968e58fc376f7be857fb3b2e34') in 0.027052 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

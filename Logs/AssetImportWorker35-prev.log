@@ -1,0 +1,818 @@
+Using pre-set license
+Built from '6000.0/respin/6000.0.60f1-f02d6f9f9009' branch; Version is '6000.0.60f1 (61dfb374e36f) revision 6414259'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) 64bit Professional' Language: 'es' Physical Memory: 32383 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2025-12-26T00:56:22Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.0.60f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker35
+-projectPath
+C:/Users/danie/OneDrive/Desktop/UdemyProyect
+-logFile
+Logs/AssetImportWorker35.log
+-srvPort
+53294
+-job-worker-count
+15
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/danie/OneDrive/Desktop/UdemyProyect
+C:/Users/danie/OneDrive/Desktop/UdemyProyect
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [41812]  Target information:
+
+Player connection [41812]  * "[IP] 192.168.100.55 [Port] 0 [Flags] 2 [Guid] 1232399714 [EditorId] 1232399714 [Version] 1048832 [Id] WindowsEditor(7,Daniel) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [41812]  * "[IP] 172.26.128.1 [Port] 0 [Flags] 2 [Guid] 1232399714 [EditorId] 1232399714 [Version] 1048832 [Id] WindowsEditor(7,Daniel) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [41812]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 1232399714 [EditorId] 1232399714 [Version] 1048832 [Id] WindowsEditor(7,Daniel) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [41812] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [41812] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 15
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 1.50 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.60f1 (61dfb374e36f)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.60f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/danie/OneDrive/Desktop/UdemyProyect/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4080 Laptop GPU (ID=0x27e0)
+    Vendor:   NVIDIA
+    VRAM:     11997 MB
+    Driver:   32.0.15.8180
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.60f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.60f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.60f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56852
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.60f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.60f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002283 seconds.
+- Loaded All Assemblies, in  0.299 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.300 seconds
+Domain Reload Profiling: 598ms
+	BeginReloadAssembly (102ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (27ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (122ms)
+		LoadAssemblies (100ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (119ms)
+			TypeCache.Refresh (118ms)
+				TypeCache.ScanAssembly (108ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (301ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (261ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (20ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (60ms)
+			ProcessInitializeOnLoadAttributes (134ms)
+			ProcessInitializeOnLoadMethodAttributes (43ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.653 seconds
+Refreshing native plugins compatible for Editor in 0.88 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.819 seconds
+Domain Reload Profiling: 1470ms
+	BeginReloadAssembly (146ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (26ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (28ms)
+	LoadAllAssembliesAndSetupDomain (441ms)
+		LoadAssemblies (313ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (208ms)
+			TypeCache.Refresh (150ms)
+				TypeCache.ScanAssembly (136ms)
+			BuildScriptInfoCaches (48ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (820ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (699ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (118ms)
+			ProcessInitializeOnLoadAttributes (453ms)
+			ProcessInitializeOnLoadMethodAttributes (117ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 2.25 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6716 unused Assets / (6.4 MB). Loaded Objects now: 7400.
+Memory consumption went from 156.1 MB to 149.7 MB.
+Total: 10.682400 ms (FindLiveObjects: 0.474200 ms CreateObjectMapping: 0.316900 ms MarkObjects: 6.481900 ms  DeleteObjects: 3.408000 ms)
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.41 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 30 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6703 unused Assets / (6.3 MB). Loaded Objects now: 7400.
+Memory consumption went from 153.6 MB to 147.2 MB.
+Total: 11.288000 ms (FindLiveObjects: 0.716700 ms CreateObjectMapping: 0.482100 ms MarkObjects: 6.668600 ms  DeleteObjects: 3.419300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 19664.572537 seconds.
+  path: Assets/Scripts/PlayerMove.cs
+  artifactKey: Guid(621ef9d80ee7ab249b9edd796119f569) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/PlayerMove.cs using Guid(621ef9d80ee7ab249b9edd796119f569) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9d0cb4d2adad26b26e23a64ea241c00e') in 0.16409 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.93 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 30 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6703 unused Assets / (6.2 MB). Loaded Objects now: 7402.
+Memory consumption went from 154.4 MB to 148.2 MB.
+Total: 11.173700 ms (FindLiveObjects: 0.881500 ms CreateObjectMapping: 0.409500 ms MarkObjects: 6.529500 ms  DeleteObjects: 3.351700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.561 seconds
+Refreshing native plugins compatible for Editor in 0.92 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.542 seconds
+Domain Reload Profiling: 1105ms
+	BeginReloadAssembly (191ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (11ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (45ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (18ms)
+	LoadAllAssembliesAndSetupDomain (321ms)
+		LoadAssemblies (258ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (144ms)
+			TypeCache.Refresh (8ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (125ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (543ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (443ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (83ms)
+			ProcessInitializeOnLoadAttributes (313ms)
+			ProcessInitializeOnLoadMethodAttributes (37ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 1.19 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 30 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6714 unused Assets / (6.1 MB). Loaded Objects now: 7405.
+Memory consumption went from 157.7 MB to 151.6 MB.
+Total: 6.011300 ms (FindLiveObjects: 0.398500 ms CreateObjectMapping: 0.349000 ms MarkObjects: 3.340800 ms  DeleteObjects: 1.922100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.494 seconds
+Refreshing native plugins compatible for Editor in 1.13 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.570 seconds
+Domain Reload Profiling: 1065ms
+	BeginReloadAssembly (145ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (10ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (33ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (19ms)
+	LoadAllAssembliesAndSetupDomain (299ms)
+		LoadAssemblies (226ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (133ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (116ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (570ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (465ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (81ms)
+			ProcessInitializeOnLoadAttributes (326ms)
+			ProcessInitializeOnLoadMethodAttributes (47ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 1.12 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 30 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6714 unused Assets / (5.9 MB). Loaded Objects now: 7407.
+Memory consumption went from 157.8 MB to 151.9 MB.
+Total: 7.304900 ms (FindLiveObjects: 0.488500 ms CreateObjectMapping: 0.349000 ms MarkObjects: 4.268800 ms  DeleteObjects: 2.196900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.493 seconds
+Refreshing native plugins compatible for Editor in 0.99 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.583 seconds
+Domain Reload Profiling: 1077ms
+	BeginReloadAssembly (142ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (9ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (32ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (20ms)
+	LoadAllAssembliesAndSetupDomain (300ms)
+		LoadAssemblies (229ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (131ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (115ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (584ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (481ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (82ms)
+			ProcessInitializeOnLoadAttributes (343ms)
+			ProcessInitializeOnLoadMethodAttributes (47ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Refreshing native plugins compatible for Editor in 1.22 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 30 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6714 unused Assets / (5.9 MB). Loaded Objects now: 7409.
+Memory consumption went from 157.8 MB to 151.9 MB.
+Total: 7.005400 ms (FindLiveObjects: 0.455900 ms CreateObjectMapping: 0.287100 ms MarkObjects: 4.050900 ms  DeleteObjects: 2.210100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 429.577053 seconds.
+  path: Assets/Scripts/PlayerMove.cs
+  artifactKey: Guid(621ef9d80ee7ab249b9edd796119f569) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/PlayerMove.cs using Guid(621ef9d80ee7ab249b9edd796119f569) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0e8f7f335fe9ae13dd5186474a830ba7') in 0.1510068 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 29.269920 seconds.
+  path: Assets/Animations
+  artifactKey: Guid(c4ce5cb3e435bf146950677547a40294) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Animations using Guid(c4ce5cb3e435bf146950677547a40294) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f853e8d60c8ad998cde21b620270e35a') in 0.0005917 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 74.752166 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/ogg/Tracks/Floating Dream.ogg
+  artifactKey: Guid(8f1738b3a67dfe94588c8c825b09675f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/ogg/Tracks/Floating Dream.ogg using Guid(8f1738b3a67dfe94588c8c825b09675f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '31903a5e4cfbc1cb4b8dc2d913d061c5') in 0.0515357 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/ogg/Sound Effects/alien remarks 2.ogg
+  artifactKey: Guid(169bd07a09004aa42ac4eea037b75d16) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/ogg/Sound Effects/alien remarks 2.ogg using Guid(169bd07a09004aa42ac4eea037b75d16) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6ec27f26b67954c0acc0a5e81d59e9d5') in 0.0386227 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Polar Lights.mp3
+  artifactKey: Guid(d4c110d976a56984689f1c3327d0c483) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Polar Lights.mp3 using Guid(d4c110d976a56984689f1c3327d0c483) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '57fa4445cb824e02c58fabbaa6fd1361') in 0.0383081 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Tracks/Strange Worlds.wav
+  artifactKey: Guid(4e7a13801ac6bc64b8464409b864d862) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Tracks/Strange Worlds.wav using Guid(4e7a13801ac6bc64b8464409b864d862) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'afe4f7b2b05f5b5ead2e6651b07e4309') in 0.0335861 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4
+  artifactKey: Guid(7a69d71f5677828478f83056f9005638) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4 using Guid(7a69d71f5677828478f83056f9005638) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6620b935825bc16e0a7f5e7cc56f341c') in 0.0140686 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/ogg/Sound Effects/alien remarks.ogg
+  artifactKey: Guid(a2b2605c6da2e8c4b8a3480af674d4fc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/ogg/Sound Effects/alien remarks.ogg using Guid(a2b2605c6da2e8c4b8a3480af674d4fc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1b6b203e230db88dd49ba752aa010ddf') in 0.035035 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Evening Harmony.mp3
+  artifactKey: Guid(26200ce8a32decd40bd5dacb46ee6495) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Evening Harmony.mp3 using Guid(26200ce8a32decd40bd5dacb46ee6495) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6876b1efd2e150d019ae8c6718651ced') in 0.038921 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)
+  artifactKey: Guid(64335472bf708da408a87c542951ae84) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro) using Guid(64335472bf708da408a87c542951ae84) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ba2b36c40b1d2b9c1627981533624028') in 0.0159887 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/ogg/Sound Effects/shadow.ogg
+  artifactKey: Guid(73c8583c1ce609c4cb4cd658438e1a26) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/ogg/Sound Effects/shadow.ogg using Guid(73c8583c1ce609c4cb4cd658438e1a26) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '71b0be5735c50483671ba8af969e4a17') in 0.045254 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/ogg/Sound Effects/alien remarks 3.ogg
+  artifactKey: Guid(04b91ae689fb37641b9282b1e7a5faec) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/ogg/Sound Effects/alien remarks 3.ogg using Guid(04b91ae689fb37641b9282b1e7a5faec) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f88879c1c96e9df42aef46bf19eb5c6b') in 0.0454616 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Sound Effects/alien remarks 3.mp3
+  artifactKey: Guid(b815b450ac12ee640963174e1df2adcf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Sound Effects/alien remarks 3.mp3 using Guid(b815b450ac12ee640963174e1df2adcf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5e62be567e339f6e3b905a8ec2dd6dff') in 0.0556574 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Sound Effects/stalker.mp3
+  artifactKey: Guid(8a3bc67c974d5844fa5c93adc2ff0eb9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Sound Effects/stalker.mp3 using Guid(8a3bc67c974d5844fa5c93adc2ff0eb9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '79798631eede2e9fb14eb30ccbc65771') in 0.048733 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Sound Effects/alien remarks.mp3
+  artifactKey: Guid(ad09e53c76dd34f4caee800076ae5a01) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Sound Effects/alien remarks.mp3 using Guid(ad09e53c76dd34f4caee800076ae5a01) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2534421f6fa9e358726e08ae3c6e792a') in 0.046343 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Tracks/Whispering Woods.wav
+  artifactKey: Guid(f78a153dcbf7ef64e90e7bbea056d918) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Tracks/Whispering Woods.wav using Guid(f78a153dcbf7ef64e90e7bbea056d918) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ad72f9b28b899c089739356bb1abe545') in 0.0419466 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Tracks/Polar Lights.wav
+  artifactKey: Guid(0884776dcaf778543b61708b641386e4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Tracks/Polar Lights.wav using Guid(0884776dcaf778543b61708b641386e4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4c94346b74451ae5e15899ab506be057') in 0.0413155 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Music
+  artifactKey: Guid(879d0209bc95e854baa1b7fee5e76379) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music using Guid(879d0209bc95e854baa1b7fee5e76379) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '10048ede1399d41e487f5f775df57164') in 0.0142195 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/thumbnail.png
+  artifactKey: Guid(6c02c70b508c4a84c9500bea18170549) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/thumbnail.png using Guid(6c02c70b508c4a84c9500bea18170549) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eaf6912731585cbc0568a0610525c797') in 0.076506 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Sound Effects
+  artifactKey: Guid(5a61743d7bbd7c04c8de8d1926e114b2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Sound Effects using Guid(5a61743d7bbd7c04c8de8d1926e114b2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eee6238e46276510d5a13f8c8794fa08') in 0.0155711 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Gentle Breeze.mp3
+  artifactKey: Guid(0f179beae1d233f45a65d4940e34df6e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Gentle Breeze.mp3 using Guid(0f179beae1d233f45a65d4940e34df6e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '11c79a62ee547bf0272dcd16682a23c5') in 0.0432379 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Strange Worlds.mp3
+  artifactKey: Guid(a621cc82ca6404740809d3df2c764605) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Strange Worlds.mp3 using Guid(a621cc82ca6404740809d3df2c764605) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '85653ad10a804105d5270d601f336585') in 0.0545603 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Sound Effects/shadow.mp3
+  artifactKey: Guid(d08ee4ce8e65d8b4f931d832c50b23e1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Sound Effects/shadow.mp3 using Guid(d08ee4ce8e65d8b4f931d832c50b23e1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '23c412fbc05bea8ca716d524fc84feeb') in 0.0378721 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Tracks/Cuddle Clouds.wav
+  artifactKey: Guid(4cb815fa21a98d44787a5a00897861e6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Tracks/Cuddle Clouds.wav using Guid(4cb815fa21a98d44787a5a00897861e6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0c50247927e7b052394263ec926c04be') in 0.037624 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks
+  artifactKey: Guid(852a5d504da366b48906650b7a2d124b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks using Guid(852a5d504da366b48906650b7a2d124b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b424a2600fcbabbc5f1755f3b2669631') in 0.0172262 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Sound Effects/underwater world.mp3
+  artifactKey: Guid(4522aab5461365d45a11018210b50058) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Sound Effects/underwater world.mp3 using Guid(4522aab5461365d45a11018210b50058) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c8f1995892ebd336bad094d555416f69') in 0.0417651 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Tracks/Gentle Breeze.wav
+  artifactKey: Guid(0aac62e71d1f95a4d9d499bc69c3ddb6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Tracks/Gentle Breeze.wav using Guid(0aac62e71d1f95a4d9d499bc69c3ddb6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cf3dbea634e9e4c6c42699ab98ff83e7') in 0.0404189 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Sound Effects/alien remarks 2.wav
+  artifactKey: Guid(3645fb2d408bfcc4a8a80d17be9e7d96) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Sound Effects/alien remarks 2.wav using Guid(3645fb2d408bfcc4a8a80d17be9e7d96) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f42e9f90404f3335094c45e34a3a78bd') in 0.0440115 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Tracks/Wanderer's Tale.wav
+  artifactKey: Guid(c0d063e0fcc94504db61362051c39940) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Tracks/Wanderer's Tale.wav using Guid(c0d063e0fcc94504db61362051c39940) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '130a01a6af110d00ccf04f34946f6a6d') in 0.0401671 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/ogg/Tracks/Strange Worlds.ogg
+  artifactKey: Guid(b3f02a29d21399b4fa0850e9af662283) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/ogg/Tracks/Strange Worlds.ogg using Guid(b3f02a29d21399b4fa0850e9af662283) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0c905ac2685095b146cc6490ee2fe7b8') in 0.0407559 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Wanderer's Tale.mp3
+  artifactKey: Guid(fe5d4929f5470f44091ca2dc51cfb84e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Wanderer's Tale.mp3 using Guid(fe5d4929f5470f44091ca2dc51cfb84e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3f1abce6942bf89ff2791d78e78fdcba') in 0.0408494 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Tracks
+  artifactKey: Guid(284ada813efc582418c4babade5d5402) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Tracks using Guid(284ada813efc582418c4babade5d5402) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6e790416612577bbecc59f44daaa796f') in 0.0153172 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Whispering Woods.mp3
+  artifactKey: Guid(dd53f9437329493449a1e5c8042f8e1e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Whispering Woods.mp3 using Guid(dd53f9437329493449a1e5c8042f8e1e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd829082d721658c841e2cefca2c4744d') in 0.0462334 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Sound Effects/underwater world.wav
+  artifactKey: Guid(ef4b9fdc2f75310458a2902a6641e9a6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Sound Effects/underwater world.wav using Guid(ef4b9fdc2f75310458a2902a6641e9a6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8e1a5c21f3f72efa586f71f54be433b6') in 0.0399423 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Sound Effects
+  artifactKey: Guid(ad6f4f8d493319f4c8b1a83218a32fd5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Sound Effects using Guid(ad6f4f8d493319f4c8b1a83218a32fd5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3e7d06272b77fec3311f4a87a8abb604') in 0.0163177 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3
+  artifactKey: Guid(fd4a5074212ce0643a75c6ab324555e1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3 using Guid(fd4a5074212ce0643a75c6ab324555e1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f939c766f404b654b6616222b6ef86ef') in 0.0159844 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav
+  artifactKey: Guid(3024ee71abf96574aae1537311d5cf95) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav using Guid(3024ee71abf96574aae1537311d5cf95) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6fc18a47186df1836125e3ea261ee387') in 0.014442 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Sound Effects/alien remarks 3.wav
+  artifactKey: Guid(d3764b9021e91544fa174fdfdeca71ff) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Sound Effects/alien remarks 3.wav using Guid(d3764b9021e91544fa174fdfdeca71ff) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e257bf9cfac878c583a94f8260f1a082') in 0.0374161 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Sound Effects/shadow.wav
+  artifactKey: Guid(462f45086dde0f640b90f650006db334) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/wav/Sound Effects/shadow.wav using Guid(462f45086dde0f640b90f650006db334) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '776aa3a305d6c9b152b3d9889bec3415') in 0.0439004 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/ogg/Tracks/Whispering Woods.ogg
+  artifactKey: Guid(41c083597496973428cf3a5b8fff3acc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/ogg/Tracks/Whispering Woods.ogg using Guid(41c083597496973428cf3a5b8fff3acc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b0ce07d6fe430040100a81f5018d18cc') in 0.0449179 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/ogg/Tracks/Wanderers Tale.ogg
+  artifactKey: Guid(7688d3cd8bb54714d95ba175039831e2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/ogg/Tracks/Wanderers Tale.ogg using Guid(7688d3cd8bb54714d95ba175039831e2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'de3d949617693943862f1adfce31622b') in 0.0393557 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 106.318293 seconds.
+  path: Assets/Music
+  artifactKey: Guid(879d0209bc95e854baa1b7fee5e76379) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Music using Guid(879d0209bc95e854baa1b7fee5e76379) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1a0a5b3be5be1d0c939e3d728a0bcd66') in 0.0007274 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.882702 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4
+  artifactKey: Guid(7a69d71f5677828478f83056f9005638) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4 using Guid(7a69d71f5677828478f83056f9005638) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9a244dc58abf2327cdcbfa1c609fe58e') in 0.0004504 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.679088 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)
+  artifactKey: Guid(64335472bf708da408a87c542951ae84) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro) using Guid(64335472bf708da408a87c542951ae84) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4a8dadcb810b40e7580a7656ffcffc43') in 0.0004665 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.073792 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/thumbnail.png
+  artifactKey: Guid(6c02c70b508c4a84c9500bea18170549) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/thumbnail.png using Guid(6c02c70b508c4a84c9500bea18170549) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cff71c262500a1ecad5a209c97b767ba') in 0.0904997 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.110212 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio
+  artifactKey: Guid(1578ceeec5c35ef48bc99ab74bd60646) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio using Guid(1578ceeec5c35ef48bc99ab74bd60646) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2edf319779e63a1221489f17bf3802b1') in 0.0007546 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.495391 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3
+  artifactKey: Guid(fd4a5074212ce0643a75c6ab324555e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3 using Guid(fd4a5074212ce0643a75c6ab324555e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '90a7e6fb30b4d8081d7adba0bd1f85f7') in 0.0004257 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.671692 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks
+  artifactKey: Guid(852a5d504da366b48906650b7a2d124b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks using Guid(852a5d504da366b48906650b7a2d124b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0f385d9d5187029286ee668c793c0de0') in 0.0004623 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.052334 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Cuddle Clouds.mp3
+  artifactKey: Guid(e94effd239aa00d46b67d9241cb51984) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Cuddle Clouds.mp3 using Guid(e94effd239aa00d46b67d9241cb51984) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '82f9b38d4dec7520e156294ca61c04fa') in 0.0501797 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Strange Worlds.mp3
+  artifactKey: Guid(a621cc82ca6404740809d3df2c764605) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Strange Worlds.mp3 using Guid(a621cc82ca6404740809d3df2c764605) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '77260b05259f228be3951578ab1d537f') in 0.0160026 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Sunlight Through Leaves.mp3
+  artifactKey: Guid(a2b9a1f20a7a07b4fb0f8c70aa49b640) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Sunlight Through Leaves.mp3 using Guid(a2b9a1f20a7a07b4fb0f8c70aa49b640) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '33ba0093674490ef35fc99eda09d6047') in 0.0217822 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Wanderer's Tale.mp3
+  artifactKey: Guid(fe5d4929f5470f44091ca2dc51cfb84e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Wanderer's Tale.mp3 using Guid(fe5d4929f5470f44091ca2dc51cfb84e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '31c70e18a565ec3cb19372a0c7d7b30d') in 0.0246596 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Forgotten Biomes.mp3
+  artifactKey: Guid(602e6432599f0e1498de6f0f666af65a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Forgotten Biomes.mp3 using Guid(602e6432599f0e1498de6f0f666af65a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a6e85fdbf728f56f4dba19771f75e47b') in 0.0266266 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Gentle Breeze.mp3
+  artifactKey: Guid(0f179beae1d233f45a65d4940e34df6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Music/Cozy Tunes (Pro) v1.4/Cozy Tunes (Pro)/Audio/mp3/Tracks/Gentle Breeze.mp3 using Guid(0f179beae1d233f45a65d4940e34df6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ebe1adb57ffe82c4bc5eb8cabba2a94a') in 0.0276286 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
